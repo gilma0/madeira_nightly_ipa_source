@@ -1,4 +1,10 @@
 {
+  "sha256:ad69b7cf481d5a4acdbe9f3b30a7bcf9a665103cae5343167037b9bc9c79455c": {
+    "bundleIdentifier": "com.willfaust.madeora",
+    "version": "0.2.209",
+    "buildVersion": "209",
+    "minOSVersion": "18.0"
+  },
   "sha256:214439737d6efe9cfd46248b723b59a94bb7f92f267080723f00a7846fdae852": {
     "bundleIdentifier": "com.willfaust.madeora",
     "version": "0.2.181",
