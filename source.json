@@ -15,6 +15,24 @@
       "iconURL": "https://raw.githubusercontent.com/camhoc/Madeira/main/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "versions": [
         {
+          "version": "0.2.215",
+          "buildVersion": "215",
+          "marketingVersion": "0.2.215-og",
+          "date": "2026-12-18T02:41:57Z",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.215-og/Madeira.Nightly.215.og.ipa",
+          "size": 361615980,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.2.212",
+          "buildVersion": "212",
+          "marketingVersion": "0.2.212-og",
+          "date": "2026-12-18T02:40:19Z",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.212-og/Madeira.Nightly.212.og.ipa",
+          "size": 264979825,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.2.209",
           "buildVersion": "209",
           "marketingVersion": "0.2.209-og",
